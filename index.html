@@ -103,3 +103,42 @@ description: "离开世界之前，一切都是过程。"
     </div>
   </section>
 </main>
+
+{% unless paginator.page > 1 %}
+<aside class="memorial-notice" id="buffett-notice" aria-label="巴菲特纪念专页" hidden>
+  <a class="memorial-notice__link" href="{{ '/Buffett/' | relative_url }}">
+    <img src="{{ '/img/warren-buffett.jpg' | relative_url }}" width="92" height="108" alt="">
+    <span class="memorial-notice__copy">
+      <span class="memorial-notice__label">纪念专页</span>
+      <strong>沃伦·巴菲特</strong>
+      <span class="memorial-notice__subtitle">一生与复利 <span aria-hidden="true">→</span></span>
+    </span>
+  </a>
+  <button class="memorial-notice__close" type="button" aria-label="关闭纪念页提示">×</button>
+</aside>
+<script>
+  (() => {
+    const notice = document.getElementById('buffett-notice');
+    notice.querySelector('button').addEventListener('click', () => {
+      notice.hidden = true;
+    });
+    function showTwoSecondsAfter(startTime) {
+      const remaining = Math.max(0, startTime + 2000 - performance.now());
+      window.setTimeout(() => { notice.hidden = false; }, remaining);
+    }
+
+    if (window.PerformanceObserver?.supportedEntryTypes?.includes('paint')) {
+      const observer = new PerformanceObserver(entries => {
+        const firstContent = entries.getEntriesByName('first-contentful-paint')[0];
+        if (firstContent) {
+          observer.disconnect();
+          showTwoSecondsAfter(firstContent.startTime);
+        }
+      });
+      observer.observe({ type: 'paint', buffered: true });
+    } else {
+      requestAnimationFrame(() => requestAnimationFrame(showTwoSecondsAfter));
+    }
+  })();
+</script>
+{% endunless %}
