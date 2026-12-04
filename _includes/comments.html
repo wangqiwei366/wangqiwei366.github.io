@@ -1,4 +1,4 @@
-{% assign comments_api = site.comment_api_url | default: site.comments_api_url | default: 'https://wangqiwei366-site-admin.wangqiwei366.workers.dev' %}
+{% assign comments_api = site.comment_api_url | default: site.comments_api_url %}
 <section class="site-comments" data-comments-root
     data-api-base="{{ comments_api | escape }}"
     data-article-id="{{ page.url | replace: 'index.html', '' | escape }}"
@@ -13,6 +13,10 @@
 
     <div class="comments-list" data-comments-list aria-live="polite">
         <p class="comments-empty">正在加载评论……</p>
+    </div>
+    <div data-comments-issue hidden>
+        <p class="comments-message" data-comments-error data-kind="error" role="status"></p>
+        <button class="comments-button comments-button-secondary" type="button" data-comments-retry>重新加载评论</button>
     </div>
 
     <div class="comments-account" data-comments-account>
@@ -37,15 +41,15 @@
                 </div>
             </div>
 
-            <form class="comments-form" data-auth-form="login">
+            <form class="comments-form" method="post" data-auth-form="login">
                 <div class="comments-fields comments-fields-login">
-                    <label>用户 ID<input name="id" type="text" required inputmode="numeric" pattern="[1-9][0-9]{5}" minlength="6" maxlength="6" autocomplete="username" spellcheck="false" placeholder="6 位数字 ID" title="请输入 6 位数字用户 ID"></label>
+                    <label>用户 ID<input name="id" type="text" required inputmode="numeric" pattern="[1-9][0-9]{5}" enterkeyhint="next" autocomplete="username" spellcheck="false" placeholder="6 位数字 ID" title="请输入 6 位数字用户 ID"></label>
                     <label>密码<input name="password" type="password" required autocomplete="current-password" placeholder="至少 8 个字符"></label>
                 </div>
                 <button class="comments-button" type="submit">登录</button>
             </form>
 
-            <form class="comments-form" data-auth-form="register" hidden>
+            <form class="comments-form" method="post" data-auth-form="register" hidden>
                 <div class="comments-fields comments-fields-register">
                     <label>昵称<input name="nickname" required maxlength="40" autocomplete="nickname" placeholder="显示在评论旁的名字"></label>
                     <label>密码<input name="password" type="password" required minlength="8" maxlength="128" autocomplete="new-password" placeholder="至少 8 个字符"></label>
@@ -66,4 +70,4 @@
         </form>
     </div>
 </section>
-<script src="{{ '/js/comments.js?v=2.2.1' | prepend: site.baseurl }}" defer></script>
+<script src="{{ '/js/comments.js?v=20261204' | prepend: site.baseurl }}" defer></script>
