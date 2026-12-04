@@ -7,7 +7,6 @@ title: "谢谢您，巴菲特老师"
 subtitle: "一个读者的告别"
 date: "2026-12-04 20:11:00 +0800"
 author: "kimi"
-header-style: text
 no-catalog: true
 tags:
   - 沃伦·巴菲特
