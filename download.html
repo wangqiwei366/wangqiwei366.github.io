@@ -1,7 +1,7 @@
 ---
 layout: default
 title: 下载软件
-description: 选择适合你的设备版本，随时打开 KIMI Blog。
+description: 下载 67书院与 KIMI Blog 的客户端、安装包和源码，查看苹果设备安装说明。
 permalink: /download/
 ---
 
@@ -9,21 +9,116 @@ permalink: /download/
     <section class="download-hero site-shell" aria-labelledby="download-title">
         <p class="download-eyebrow">KIMI BLOG · DOWNLOADS</p>
         <h1 id="download-title">把思考带在身边</h1>
-        <p class="download-hero__intro">选择适合你的版本，在任何设备上继续阅读 KIMI Blog。</p>
-        <div class="download-hero__meta" aria-label="版本信息">
-            <span>客户端版本 v2.2.1</span>
-            <span>免费使用 · 持续更新</span>
-        </div>
-        <p class="download-hero__intro"><a href="{{ '/downloads/RELEASE-2.2.1.md' | prepend: site.baseurl }}">2.2.1 更新说明</a> · <a href="{{ '/downloads/SHA256SUMS-2.2.1.txt' | prepend: site.baseurl }}">完整 SHA-256 校验清单</a></p>
+        <p class="download-hero__intro">选择应用，下载适合你设备的版本。</p>
+        <nav class="download-jumps" aria-label="选择应用">
+            <a href="#shuyuan67">
+                <img src="{{ '/downloads/shuyuan67/icon.png' | relative_url }}" alt="" width="32" height="32">
+                67书院 <span>v1.0.0</span>
+            </a>
+            <a href="#kimi-blog">
+                <img src="{{ '/pwa/icons/128.png' | relative_url }}" alt="" width="32" height="32">
+                KIMI Blog <span>v2.2.1</span>
+            </a>
+        </nav>
     </section>
 
-    <section class="download-options site-shell" aria-labelledby="download-options-title">
+    <section class="download-options site-shell" id="shuyuan67" aria-labelledby="shuyuan-title">
         <div class="download-section-heading">
             <div>
-                <p class="download-eyebrow">CHOOSE YOUR VERSION</p>
-                <h2 id="download-options-title">选择你的设备</h2>
+                <p class="download-eyebrow">67 SHUYUAN · V1.0.0</p>
+                <h2 id="shuyuan-title">67书院</h2>
+            </div>
+            <p>用书院账号登录，作品、评论、收藏和读到的章节会与书院网站同步。</p>
+        </div>
+
+        <div class="download-grid">
+            <article class="download-option glass-card">
+                <div class="download-option__topline">
+                    <span class="download-option__icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                            <rect x="6" y="2" width="12" height="20" rx="2.5" />
+                            <path d="M10 18.5h4" />
+                        </svg>
+                    </span>
+                    <span class="download-badge download-badge--ready">已签名</span>
+                </div>
+                <h3>Android</h3>
+                <p>适用于 Android 8.0 及以上的手机和平板。下载后，在设备上打开 APK 安装。</p>
+                <div class="download-option__actions">
+                    <a class="download-action" href="{{ '/downloads/shuyuan67/Shuyuan67-Android-1.0.0.apk' | relative_url }}" download aria-label="下载 67书院 Android APK">下载 APK</a>
+                    <span class="download-option__hint">28.5 KB · 需联网</span>
+                </div>
+            </article>
+
+            <article class="download-option glass-card">
+                <div class="download-option__topline">
+                    <span class="download-option__icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                            <rect x="2" y="3.5" width="20" height="13.5" rx="2" />
+                            <path d="M8 21h8M12 17v4" />
+                        </svg>
+                    </span>
+                    <span class="download-badge download-badge--available">x64</span>
+                </div>
+                <h3>Windows</h3>
+                <p>适用于 Windows 10 / 11，需要 WebView2。可安装到桌面，也可完整解压 ZIP 后运行。Windows 程序未签名。</p>
+                <div class="download-option__actions">
+                    <a class="download-action" href="{{ '/downloads/shuyuan67/Shuyuan67-Windows-x64-Setup-1.0.0.exe' | relative_url }}" download aria-label="下载 67书院 Windows x64 安装版 EXE">安装版 EXE</a>
+                    <a class="download-action" href="{{ '/downloads/shuyuan67/Shuyuan67-Windows-x64-Portable-1.0.0.zip' | relative_url }}" download aria-label="下载 67书院 Windows x64 免安装版 ZIP">免安装 ZIP</a>
+                </div>
+            </article>
+
+            <article class="download-option glass-card">
+                <div class="download-option__topline">
+                    <span class="download-option__icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                            <circle cx="12" cy="12" r="9" />
+                            <path d="m15.6 8.4-2.3 4.9-4.9 2.3 2.3-4.9z" />
+                        </svg>
+                    </span>
+                    <span class="download-badge download-badge--available">网页 App</span>
+                </div>
+                <h3>iPhone · iPad · Mac</h3>
+                <div class="shuyuan-apple">
+                    <p>用 Safari 打开书院。iPhone 和 iPad 选「分享 → 添加到主屏幕」；Mac 选「文件 → 添加到程序坞」。</p>
+                    <a href="{{ '/downloads/shuyuan67/apple-qr.png' | relative_url }}" aria-label="放大 67书院苹果设备入口二维码">
+                        <img src="{{ '/downloads/shuyuan67/apple-qr.png' | relative_url }}" alt="扫码打开 67书院" width="92" height="92">
+                    </a>
+                </div>
+                <div class="download-option__actions">
+                    <a class="download-action" href="https://shuyuan67.pages.dev/">打开 67书院 ↗</a>
+                    <span class="download-option__hint">扫码或直接打开</span>
+                </div>
+            </article>
+        </div>
+
+        <div class="shuyuan-resources">
+            <div>
+                <h3>安装包与源码合集</h3>
+                <p>含安卓和 Windows 安装包、苹果网页 App 入口、三端源码及安装说明。苹果工程需在 Mac 上自行编译和签名。</p>
+            </div>
+            <a class="download-action" href="{{ '/downloads/shuyuan67/Shuyuan67-Bundle-1.0.0.zip' | relative_url }}" download>下载完整包 · 2.4 MB</a>
+        </div>
+        <div class="download-links" aria-label="67书院配套资源">
+            <a href="{{ '/downloads/shuyuan67/INSTALL-1.0.0.txt' | relative_url }}">安装说明</a>
+            <a href="{{ '/downloads/shuyuan67/preview-1.0.0.png' | relative_url }}">界面实拍</a>
+            <a href="{{ '/downloads/shuyuan67/Shuyuan67-Apple-Xcode-1.0.0.zip' | relative_url }}" download>Apple Xcode 工程</a>
+            <a href="{{ '/downloads/shuyuan67/Shuyuan67-Clients-Source-1.0.0.zip' | relative_url }}" download>三端客户端源码</a>
+            <a href="{{ '/downloads/shuyuan67/SHA256SUMS-1.0.0.txt' | relative_url }}">SHA-256 校验清单</a>
+        </div>
+    </section>
+
+    <section class="download-options site-shell" id="kimi-blog" aria-labelledby="download-options-title">
+        <div class="download-section-heading">
+            <div>
+                <p class="download-eyebrow">KIMI BLOG · V2.2.1</p>
+                <h2 id="download-options-title">KIMI Blog</h2>
             </div>
             <p>2.2.1 支持长按删除本人评论，本人评论优先显示；后台新增评论管理和用户管理，各端每 10 秒静默同步，保留阅读位置与评论草稿。</p>
+        </div>
+        <div class="download-links" aria-label="KIMI Blog 配套资源">
+            <a href="{{ '/downloads/RELEASE-2.2.1.md' | prepend: site.baseurl }}">2.2.1 更新说明</a>
+            <a href="{{ '/downloads/SHA256SUMS-2.2.1.txt' | prepend: site.baseurl }}">完整 SHA-256 校验清单</a>
         </div>
 
         <div class="download-grid">

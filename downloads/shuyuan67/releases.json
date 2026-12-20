@@ -1,0 +1,73 @@
+{
+  "name": "67书院",
+  "version": "1.0.0",
+  "webApp": "https://shuyuan67.pages.dev/",
+  "artifacts": [
+    {
+      "platform": "Android",
+      "format": "apk",
+      "distribution": "signed-installable",
+      "file": "Shuyuan67-Android-1.0.0.apk",
+      "url": "/downloads/shuyuan67/Shuyuan67-Android-1.0.0.apk",
+      "version": "1.0.0",
+      "sizeBytes": 29165,
+      "sha256": "ef542c4b15dc3ef24016125e3c788f628731b4d1bb606f65964f137f10c08b28",
+      "requirements": "Android 8.0+"
+    },
+    {
+      "platform": "Windows",
+      "format": "exe",
+      "distribution": "installer",
+      "file": "Shuyuan67-Windows-x64-Setup-1.0.0.exe",
+      "url": "/downloads/shuyuan67/Shuyuan67-Windows-x64-Setup-1.0.0.exe",
+      "version": "1.0.0",
+      "sizeBytes": 1029632,
+      "sha256": "3098abcddd5564a668227b194d413fd9d626bc2fbcf40984702aed9f6ed74386",
+      "requirements": "Windows x64, WebView2"
+    },
+    {
+      "platform": "Windows",
+      "format": "zip",
+      "distribution": "portable",
+      "file": "Shuyuan67-Windows-x64-Portable-1.0.0.zip",
+      "url": "/downloads/shuyuan67/Shuyuan67-Windows-x64-Portable-1.0.0.zip",
+      "version": "1.0.0",
+      "sizeBytes": 309596,
+      "sha256": "706530f42e72a66a0920f8d04b4cdbaa3a686515fbc35621707892acf7ffc059",
+      "requirements": "Windows x64, WebView2"
+    },
+    {
+      "platform": "Apple",
+      "format": "zip",
+      "distribution": "source",
+      "file": "Shuyuan67-Apple-Xcode-1.0.0.zip",
+      "url": "/downloads/shuyuan67/Shuyuan67-Apple-Xcode-1.0.0.zip",
+      "version": "1.0.0",
+      "sizeBytes": 68413,
+      "sha256": "3a23e719c5aecbf5ca38f2192e5350704b6c76822a2fe686a8f180cc63c354ea",
+      "requirements": "Mac, Xcode, Apple signing"
+    },
+    {
+      "platform": "Android / Windows / Apple",
+      "format": "zip",
+      "distribution": "source",
+      "file": "Shuyuan67-Clients-Source-1.0.0.zip",
+      "url": "/downloads/shuyuan67/Shuyuan67-Clients-Source-1.0.0.zip",
+      "version": "1.0.0",
+      "sizeBytes": 187586,
+      "sha256": "51c67065efb4bb279802e5f931270186cba090c84e8d4c3d523d6a6ccd345225",
+      "requirements": "Android SDK / Windows / Xcode"
+    },
+    {
+      "platform": "All",
+      "format": "zip",
+      "distribution": "bundle",
+      "file": "Shuyuan67-Bundle-1.0.0.zip",
+      "url": "/downloads/shuyuan67/Shuyuan67-Bundle-1.0.0.zip",
+      "version": "1.0.0",
+      "sizeBytes": 2510030,
+      "sha256": "11682253d36c2e6592371aee1cb5ae60dee2d3cd6878a46c09e6d841b9feced6",
+      "requirements": "Android / Windows / Apple web app and source"
+    }
+  ]
+}
