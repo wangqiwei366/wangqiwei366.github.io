@@ -1,0 +1,6 @@
+250e975cf30ef85adf5fac3d6891e5cd6b7535ca39c3745eace2075508448773  Shuyuan67-Android-1.1.0.apk
+1bca2bebfdb9b0e3f0f00a5e2991957acbcbb99b8efe24adf7682fd64cbf1edd  Shuyuan67-Windows-x64-Setup-1.1.0.exe
+a2c0b33d274a485fdb44c3b18aaf94a30a0f4690ba821638cfa403f7ba334132  Shuyuan67-Windows-x64-Portable-1.1.0.zip
+e2b76c49b02180a21447797eecb90dc78c8938f252cf0fa18ddb0961a34a70c9  Shuyuan67-Apple-Xcode-1.1.0.zip
+2d89b62329289d1c0838baa09ba0312eb8ebb5bd86bc2ccd5921c384ad830a68  Shuyuan67-Clients-Source-1.1.0.zip
+8d090375e1add1eaee62f08e21a778cb42b19707b8237b06fb1183efa1d7a061  Shuyuan67-Bundle-1.1.0.zip

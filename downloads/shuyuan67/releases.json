@@ -1,73 +1,91 @@
 {
   "name": "67书院",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "webApp": "https://shuyuan67.pages.dev/",
   "artifacts": [
     {
       "platform": "Android",
       "format": "apk",
       "distribution": "signed-installable",
-      "file": "Shuyuan67-Android-1.0.0.apk",
-      "url": "/downloads/shuyuan67/Shuyuan67-Android-1.0.0.apk",
-      "version": "1.0.0",
-      "sizeBytes": 29165,
-      "sha256": "ef542c4b15dc3ef24016125e3c788f628731b4d1bb606f65964f137f10c08b28",
+      "file": "Shuyuan67-Android-1.1.0.apk",
+      "url": "/downloads/shuyuan67/Shuyuan67-Android-1.1.0.apk",
+      "version": "1.1.0",
+      "sizeBytes": 29163,
+      "sha256": "250e975cf30ef85adf5fac3d6891e5cd6b7535ca39c3745eace2075508448773",
       "requirements": "Android 8.0+"
     },
     {
       "platform": "Windows",
       "format": "exe",
       "distribution": "installer",
-      "file": "Shuyuan67-Windows-x64-Setup-1.0.0.exe",
-      "url": "/downloads/shuyuan67/Shuyuan67-Windows-x64-Setup-1.0.0.exe",
-      "version": "1.0.0",
-      "sizeBytes": 1029632,
-      "sha256": "3098abcddd5564a668227b194d413fd9d626bc2fbcf40984702aed9f6ed74386",
+      "file": "Shuyuan67-Windows-x64-Setup-1.1.0.exe",
+      "url": "/downloads/shuyuan67/Shuyuan67-Windows-x64-Setup-1.1.0.exe",
+      "version": "1.1.0",
+      "sizeBytes": 1030144,
+      "sha256": "1bca2bebfdb9b0e3f0f00a5e2991957acbcbb99b8efe24adf7682fd64cbf1edd",
       "requirements": "Windows x64, WebView2"
     },
     {
       "platform": "Windows",
       "format": "zip",
       "distribution": "portable",
-      "file": "Shuyuan67-Windows-x64-Portable-1.0.0.zip",
-      "url": "/downloads/shuyuan67/Shuyuan67-Windows-x64-Portable-1.0.0.zip",
-      "version": "1.0.0",
-      "sizeBytes": 309596,
-      "sha256": "706530f42e72a66a0920f8d04b4cdbaa3a686515fbc35621707892acf7ffc059",
+      "file": "Shuyuan67-Windows-x64-Portable-1.1.0.zip",
+      "url": "/downloads/shuyuan67/Shuyuan67-Windows-x64-Portable-1.1.0.zip",
+      "version": "1.1.0",
+      "sizeBytes": 309844,
+      "sha256": "a2c0b33d274a485fdb44c3b18aaf94a30a0f4690ba821638cfa403f7ba334132",
       "requirements": "Windows x64, WebView2"
     },
     {
       "platform": "Apple",
       "format": "zip",
       "distribution": "source",
-      "file": "Shuyuan67-Apple-Xcode-1.0.0.zip",
-      "url": "/downloads/shuyuan67/Shuyuan67-Apple-Xcode-1.0.0.zip",
-      "version": "1.0.0",
-      "sizeBytes": 68413,
-      "sha256": "3a23e719c5aecbf5ca38f2192e5350704b6c76822a2fe686a8f180cc63c354ea",
+      "file": "Shuyuan67-Apple-Xcode-1.1.0.zip",
+      "url": "/downloads/shuyuan67/Shuyuan67-Apple-Xcode-1.1.0.zip",
+      "version": "1.1.0",
+      "sizeBytes": 68772,
+      "sha256": "e2b76c49b02180a21447797eecb90dc78c8938f252cf0fa18ddb0961a34a70c9",
       "requirements": "Mac, Xcode, Apple signing"
     },
     {
       "platform": "Android / Windows / Apple",
       "format": "zip",
       "distribution": "source",
-      "file": "Shuyuan67-Clients-Source-1.0.0.zip",
-      "url": "/downloads/shuyuan67/Shuyuan67-Clients-Source-1.0.0.zip",
-      "version": "1.0.0",
-      "sizeBytes": 187586,
-      "sha256": "51c67065efb4bb279802e5f931270186cba090c84e8d4c3d523d6a6ccd345225",
+      "file": "Shuyuan67-Clients-Source-1.1.0.zip",
+      "url": "/downloads/shuyuan67/Shuyuan67-Clients-Source-1.1.0.zip",
+      "version": "1.1.0",
+      "sizeBytes": 188834,
+      "sha256": "2d89b62329289d1c0838baa09ba0312eb8ebb5bd86bc2ccd5921c384ad830a68",
       "requirements": "Android SDK / Windows / Xcode"
     },
     {
       "platform": "All",
       "format": "zip",
       "distribution": "bundle",
-      "file": "Shuyuan67-Bundle-1.0.0.zip",
-      "url": "/downloads/shuyuan67/Shuyuan67-Bundle-1.0.0.zip",
-      "version": "1.0.0",
-      "sizeBytes": 2510030,
-      "sha256": "11682253d36c2e6592371aee1cb5ae60dee2d3cd6878a46c09e6d841b9feced6",
+      "file": "Shuyuan67-Bundle-1.1.0.zip",
+      "url": "/downloads/shuyuan67/Shuyuan67-Bundle-1.1.0.zip",
+      "version": "1.1.0",
+      "sizeBytes": 2519207,
+      "sha256": "8d090375e1add1eaee62f08e21a778cb42b19707b8237b06fb1183efa1d7a061",
       "requirements": "Android / Windows / Apple web app and source"
     }
-  ]
+  ],
+  "updates": {
+    "Android": {
+      "version": "1.1.0",
+      "notes": "新增站长访问统计与全站文章总字数。启动时检查更新，由你决定是否升级。"
+    },
+    "Windows": {
+      "version": "1.1.0",
+      "notes": "新增站长访问统计与全站文章总字数。启动时检查更新，由你决定是否升级。 安装前请退出旧版。"
+    },
+    "Apple": {
+      "version": "1.1.0",
+      "notes": "新增站长访问统计与全站文章总字数。启动时检查更新，由你决定是否升级。 原生应用需在 Mac 上自行构建签名。"
+    },
+    "WebApp": {
+      "version": "1.1.0",
+      "notes": "新增站长访问统计与全站文章总字数。启动时检查更新，由你决定是否升级。"
+    }
+  }
 }
