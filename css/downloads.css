@@ -73,7 +73,9 @@
   #shuyuan67 .download-option:last-child { grid-column: 1 / -1; min-height: 0; }
 }
 @media (max-width: 780px) {
-  .download-options { scroll-margin-top: 24px; }
+  /* The mobile navbar is at the bottom; no header spacer is needed. */
+  .download-page { padding-top:16px; }
+  .download-options { scroll-margin-top: 16px; }
   .download-hero { padding-bottom: 40px; }
   #shuyuan67 { padding-bottom: 48px; }
   #shuyuan67 .download-grid { grid-template-columns: minmax(0, 1fr); }
